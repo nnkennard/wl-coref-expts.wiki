@@ -9,5 +9,11 @@ python -m pip install -r requirements.txt
 
 mkdir -p preprocessed_data/ontonotes
 python convert_to_jsonlines.py data/conll-2012/ --out-dir preprocessed_data/ontonotes
+mv preprocessed_data/ontonotes/english_development.jsonlines preprocessed_data/ontonotes/english_dev.jsonlines
 python convert_to_heads.py --d preprocessed_data/ontonotes
+
+cd original_data/tiny
+bash prep_data.sh
+
+
 ```

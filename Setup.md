@@ -7,7 +7,7 @@ conda create -y --name wl-coref python=3.7 openjdk perl
 conda activate wl-coref
 python -m pip install -r requirements.txt
 
-
+mkdir checkpoints
 for dataset in ontonotes tiny preco litbank
 do
   mkdir -p preprocessed_data/$dataset

@@ -31,6 +31,14 @@ cd original_data/preco
 # Get PreCo_1.0 into this directory
 python prep_data.py
 
+cd original_data/craft
+git clone https://github.com/UCDenver-ccp/CRAFT.git
+cd CRAFT
+# You might have to do this part somewhere where you can install Boot
+brew install boot-clj
+boot build
+
+
 
 for dataset in ontonotes tiny preco litbank
 do
